@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# TP enoncé (PDF du sujet)
+TP Industrialisation et Tracking des Expériences ML avec MLflow.pdf
+
+# Compte rendu (tous formats)
+compte_rendu.*
+rapport_figures/
+generate_report_figures.py
+
+# MLflow database
+mlflow.db
+
+# Données ML (trop lourdes pour git)
+data/raw/
+data/processed/
