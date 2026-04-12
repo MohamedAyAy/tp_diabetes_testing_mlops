@@ -16,10 +16,3 @@ TP Industrialisation et Tracking des Expériences ML avec MLflow.pdf
 compte_rendu.*
 rapport_figures/
 generate_report_figures.py
-
-# MLflow database
-mlflow.db
-
-# Données ML (trop lourdes pour git)
-data/raw/
-data/processed/

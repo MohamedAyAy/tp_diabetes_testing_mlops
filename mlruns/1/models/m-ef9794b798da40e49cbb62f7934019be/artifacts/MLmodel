@@ -1,0 +1,39 @@
+artifact_path: /home/mohamed/ateliers/tp_diabetes_mlops/mlruns/1/models/m-ef9794b798da40e49cbb62f7934019be/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.19
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.10.1
+model_id: m-ef9794b798da40e49cbb62f7934019be
+model_size_bytes: 1714079
+model_uuid: m-ef9794b798da40e49cbb62f7934019be
+prompts: null
+run_id: e7845a9bd0cf43e1ad83beb2e7e8cbd8
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "preg", "required": true}, {"type": "double",
+    "name": "plas", "required": true}, {"type": "double", "name": "pres", "required":
+    true}, {"type": "double", "name": "skin", "required": true}, {"type": "double",
+    "name": "insu", "required": true}, {"type": "double", "name": "mass", "required":
+    true}, {"type": "double", "name": "pedi", "required": true}, {"type": "double",
+    "name": "age", "required": true}]'
+  outputs: '[{"type": "long", "name": "Outcome", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-04-07 09:57:27.780707'
