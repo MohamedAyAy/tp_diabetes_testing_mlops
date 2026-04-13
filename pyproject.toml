@@ -5,10 +5,22 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "black>=26.3.1",
+    "flake8>=7.3.0",
+    "isort>=8.0.1",
     "matplotlib>=3.10.8",
     "mlflow>=3.10.1",
+    "mypy>=1.20.1",
     "numpy>=2.2.6",
     "pandas>=2.3.3",
+    "pre-commit>=4.5.1",
+    "pytest>=9.0.3",
+    "pytest-cov>=7.1.0",
     "scikit-learn>=1.7.2",
     "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.5.1",
 ]

@@ -16,3 +16,5 @@ TP Industrialisation et Tracking des Expériences ML avec MLflow.pdf
 compte_rendu.*
 rapport_figures/
 generate_report_figures.py
+compte_rendu_tests.*
+TP Pipeline ML Fiable et Testable.pdf
